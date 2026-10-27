@@ -33,4 +33,5 @@ payload:
   - '+.nintendoswitch.com'
   - '+.nintendoswitch.com.cn'
   - '+.nintendoswitch.cn'
-address/.nega-lp1-upload.s3.us-east-1.amazonaws.com'
+  - '+.nega-lp1-upload.s3.us-east-1.amazonaws.com'
+  - '+.scsi-upload-lp1.s3.us-west-2.amazonaws.com'
