@@ -1,0 +1,24 @@
+# > Binance
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,binance.us
+DOMAIN-SUFFIX,bnbstatic.com
+
+# > Bitfinex
+DOMAIN-SUFFIX,bitfinex.com
+DOMAIN-SUFFIX,api.ipify.org
+
+# > Exchanges
+DOMAIN-SUFFIX,bitstamp.net
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gemini.com
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,kucoin.com
+DOMAIN-SUFFIX,okx.com
+
+# > Data
+DOMAIN-SUFFIX,coingecko.com
+DOMAIN-SUFFIX,coinmarketcap.com
+DOMAIN-SUFFIX,etherscan.io
