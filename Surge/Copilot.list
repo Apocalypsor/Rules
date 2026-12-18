@@ -2,4 +2,6 @@ DOMAIN,copilot.microsoft.com
 DOMAIN,services.bingapis.com
 DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,edgeservices.bing.com
+DOMAIN-SUFFIX,githubcopilot.com
